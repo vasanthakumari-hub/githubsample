@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+        <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+            <fullName>ReturnReason__c</fullName>
+            <label>ReturnReason</label>
+            <type>Text</type>
+            <length>255</length>
+        </CustomField>
+        

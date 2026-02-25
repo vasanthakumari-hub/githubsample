@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+        <fullName>ChargingStation__c</fullName>
+        <label>ChargingStation</label>
+        <type>MasterDetail</type>
+        <referenceTo>EVChargingStation__c</referenceTo>
+        <relationshipLabel>ChargingStations</relationshipLabel>
+        <relationshipName>ChargingStation</relationshipName>
+        <reparentableMasterDetail>false</reparentableMasterDetail>
+    </CustomField>
+    
